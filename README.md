@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F766E,100:40FDC1&height=220&section=header&text=Rangga&fontSize=72&fontColor=FFFFFF&fontAlignY=36&desc=Fullstack%20%E2%80%A2%20Network%20%26%20Security%20%E2%80%A2%20Creative&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Rangga - Fullstack, Network and Security, Creative" />
+  <img src="./header.svg" width="100%" alt="Rangga - Fullstack, Network and Security, Creative" />
 </p>
 
 <p align="center">
@@ -123,5 +123,5 @@ const rangga = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:40FDC1,50:0F766E,100:0D1117&height=120&section=footer" width="100%" alt="Footer wave" />
+  <img src="./footer.svg" width="100%" alt="Footer wave" />
 </p>
