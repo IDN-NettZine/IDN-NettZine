@@ -1,108 +1,70 @@
-<!-- **![Rangga a.k.a NettZine](img/alamak.png)** -->
-
-
-###
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=3000&pause=1200&color=40FDC1&center=true&vCenter=true&width=500&height=60&lines=WELCOME+TO+IDN-NETTZINE!;FULLSTACK+%7C+NETWORK+%7C+CREATIVE;SUKA+MEMPELAJARI+HAL+BARU">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=3000&pause=1200&color=40FDC1&center=true&vCenter=true&width=560&height=56&lines=WELCOME+TO+IDN-NETTZINE!;FULLSTACK+%7C+NETWORK+%7C+CREATIVE;ALWAYS+LEARNING+NEW+TECH" alt="Typing Banner" />
 </p>
 
-<h3 align="center">👋 Aku Rangga 👋</h3>
+<h2 align="center">👋 Halo, Aku Rangga</h2>
 <p align="center">
-Berasal dari <b>Indonesia</b> dan aku adalah <b>Tech Enthusiast</b> yang punya minat besar di bidang <b>IT</b> seperti <b>Programming</b>, <b>Network</b>, <b>Editing</b>, <B>Design UI/UX</B> dan <b>Konten Kreatif Digital</b>. Saat ini aku mengembangkan kemampuan di bidang <b>App Development</b> dan <b>AI</b> sebagai fondasi untuk karier di industri teknologi🔥.
+  Tech enthusiast dari <b>Indonesia</b> dengan ketertarikan di <b>Fullstack Web</b>, <b>Network &amp; Cybersecurity</b>, serta <b>UI/UX &amp; Creative Media</b>. Saat ini fokus memperdalam <b>App Development</b> dan <b>AI</b> untuk membangun produk yang fungsional sekaligus enak dilihat. 🔥
 </p>
 
-##
-
-### 🚀 Things I’ve Done :
-
-- **Web Development && AI** | Membangun Website dan AI.
-- **Cybersecurity** & **Jaringan** | Mempelajari OSINT, Linux, Mikrotik dan Cisco.
-- **Kreativitas Visual** | Menekuni fotografi, videografi, dan editing sebagai cara menyalurkan ide dan Hobi.
-
-##
-
-### ⚒️ Skills and Tools :
-
-<div align="center" font-size="30px">
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-<img src="https://skillicons.dev/icons?i=php" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="cplusplus logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=laravel" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kali" height="40" alt="Kali linux logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="node logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ps" height="40" alt="photoshop logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pr" height="40" alt="premierepro logo"  />
-</div>
-
-##
-
-### 🌐 Connect with me :
-
 <p align="center">
-  <a href="mailto:ranggapratama3004@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://wa.me/6282284738611"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
-  <a href="https://www.instagram.com/ranggasrypratama/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:ranggapratama3004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.instagram.com/ranggasrypratama/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://wa.me/6282284738611">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
 </p>
-
-##
-
-### 🏆 Trophies
-
-<div align="center">
-<img src="https://github-trophies.vercel.app/?username=IDN-NettZine&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="trophies"/>
-</div>
 
 ---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hanif-ID/Hanif-ID/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: blue)" srcset="https://raw.githubusercontent.com/Hanif-ID/Hanif-ID/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Hanif-ID/Hanif-ID/output/pacman-contribution-graph.svg">
-</picture>
+### 🚀 Focus &amp; Highlights
+
+- **Web &amp; AI Development** — Membangun aplikasi web modern dan mengeksplorasi integrasi AI.
+- **Networking &amp; Security** — Eksperimen OSINT, Linux, MikroTik, dan Cisco.
+- **Visual &amp; Creative Work** — Fotografi, videografi, editing, dan desain UI/UX.
+
+---
+
+### 🛠️ Skills &amp; Tools
+
+| Category | Stack |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=html,css,js,php,py,cpp&perline=6" alt="Languages" /> |
+| **Frameworks &amp; DB** | <img src="https://skillicons.dev/icons?i=react,nodejs,laravel,bootstrap,tailwind,mysql&perline=6" alt="Frameworks and Database" /> |
+| **Security &amp; Workflow** | <img src="https://skillicons.dev/icons?i=kali,vscode,github&perline=6" alt="Security and Tools" /> |
+| **Design &amp; Media** | <img src="https://skillicons.dev/icons?i=figma,ps,pr&perline=6" alt="Design and Media" /> |
+
+---
+
+### 📊 GitHub Stats &amp; Trophies
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IDN-NettZine&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IDN-NettZine&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=IDN-NettZine&theme=radical&no-bg=true&margin-w=6" alt="GitHub Trophies" />
+</p>
+
+<!-- Aktifkan setelah kamu menyiapkan workflow Pac-Man di akun IDN-NettZine:
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IDN-NettZine/IDN-NettZine/output/pacman-contribution-graph-dark.svg">
+    <img src="https://raw.githubusercontent.com/IDN-NettZine/IDN-NettZine/output/pacman-contribution-graph.svg" alt="Contribution Graph" />
+  </picture>
+</p>
+-->
 
 ---
 
 <p align="center">
-  🚀 Eh ada yang mampir dan baca sampai habis, hehe. Thanks ya udah mampir!<br>
-  aku kasih sedikit kata-kata dibawah!
+  🚀 Thanks sudah mampir sampai bawah!
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&duration=3000&pause=800&color=40FDC1&center=true&vCenter=true&multiline=true&width=500&height=100&lines=Kamu+mau+tau+kenapa+aku+suka+ngoding%3F;Soalnya+aku+suka+bikin+%22Commit%22....;apalagi+commit+ke+kamu+%F0%9F%98%98">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&duration=3000&pause=800&color=40FDC1&center=true&vCenter=true&multiline=true&width=520&height=96&lines=Kamu+mau+tau+kenapa+aku+suka+ngoding%3F;Soalnya+aku+suka+bikin+%22Commit%22...;apalagi+commit+ke+kamu+%F0%9F%98%98" alt="Closing Joke" />
 </p>
